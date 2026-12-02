@@ -1,0 +1,9 @@
+torch
+torchaudio
+soundfile
+numpy
+matplotlib
+tqdm
+jiwer
+sounddevice
+jupyter
